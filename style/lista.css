@@ -1,0 +1,236 @@
+/* ======== GERAL ======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f1f5f9;
+  color: #333;
+}
+
+/* ======== CABEÇALHO ======== */
+header {
+  background: #1d3557;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+header .logo img {
+  width: 45px;
+  height: 45px;
+}
+
+header h1 {
+  font-size: 22px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #a8dadc;
+}
+
+nav a.ativo {
+  color: #a8dadc;
+  font-weight: 600;
+}
+
+/* ======== FORMULÁRIO ======== */
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.form-container {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  width: 500px;
+  margin-bottom: 40px;
+}
+
+h2 {
+  text-align: center;
+  color: #1d3557;
+  margin-bottom: 10px;
+}
+
+.descricao {
+  text-align: center;
+  color: #457b9d;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 500;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #457b9d;
+  box-shadow: 0 0 5px #a8dadc;
+  outline: none;
+}
+
+/* ======== BOTÃO ======== */
+.btn {
+  width: 100%;
+  margin-top: 25px;
+  padding: 12px;
+  background: #1d3557;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #457b9d;
+}
+
+/* ======== CONTAINER LISTA ======== */
+.lista-container {
+  width: 90%;
+  max-width: 900px;
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  margin: 50px auto; /* Centraliza na tela */
+  text-align: center; /* Centraliza títulos e campo de busca */
+}
+
+.lista-container h2 {
+  margin-bottom: 10px;
+}
+
+.lista-container .descricao {
+  font-size: 14px;
+  color: #457b9d;
+  margin-bottom: 25px;
+}
+
+/* ======== CAMPO DE BUSCA ======== */
+.busca {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.busca input {
+  width: 60%;
+  max-width: 400px;
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.busca input:focus {
+  border-color: #457b9d;
+  box-shadow: 0 0 5px #a8dadc;
+  outline: none;
+}
+
+/* ======== TABELA ======== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: center; /* Centraliza conteúdo da tabela */
+}
+
+th {
+  background: #1d3557;
+  color: #fff;
+}
+
+tr:hover {
+  background-color: #f1f5f9;
+}
+
+/* ======== BOTÃO EXCLUIR ======== */
+button.excluir {
+  background: #e63946;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button.excluir:hover {
+  background: #c1121f;
+}
+
+/* ======== RODAPÉ ======== */
+footer {
+  text-align: center;
+  background: #1d3557;
+  color: #fff;
+  padding: 15px 0;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+/* ======== RESPONSIVIDADE ======== */
+@media (max-width: 700px) {
+  .busca input {
+    width: 90%;
+  }
+
+  .lista-container {
+    padding: 20px;
+  }
+
+  table {
+    font-size: 13px;
+  }
+
+  th, td {
+    padding: 8px;
+  }
+}
